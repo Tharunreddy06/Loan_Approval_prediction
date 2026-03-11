@@ -1,0 +1,3 @@
+Decision Tree | Accuracy: 0.7642 | F1: 0.8284
+Random Forest | Accuracy: 0.7724 | F1: 0.8462
+Gradient Boosting | Accuracy: 0.7561 | F1: 0.8315
